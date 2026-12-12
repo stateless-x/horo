@@ -15,8 +15,12 @@ its event runs, and says when it ends.
 Why this order: a sale offer's struck price is computed from the everyday price of the same tickets, so everyday prices
 go first; cut offers go before repricing so the Shop never shows a bundle priced above its parts.
 
-## 1. Turn off the monthly drop
+## 1. Turn off the monthly drop (do it by Dec 14: the drop's 139 price would start on Dec 15)
 Flags › `monthly_drop` › off.
+
+## 1b. Turn on the late-month bonus (any time before Dec 22; needs horo-be 78c50eb live)
+Flags › `monthly_late_bonus` (แถมดวงเดือนหน้าเมื่อเปิดปลายเดือน) › on. From the 22nd, a reader who opens this month's ดวงเดือน with a
+paid everyday ticket also gets next month's ticket free; the door says "เปิดตอนนี้ แถมตั๋วดวงเดือน…ฟรี 1 ใบ". Off again at any time.
 
 ## 2. Archive the cut offers (admin › สินค้าในร้าน (/shop/catalog) › the offer row › "เก็บข้อเสนอ", then OK)
 | Offer slot | What it is today |

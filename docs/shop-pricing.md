@@ -85,6 +85,7 @@ Cut (archived in horo-admin, nothing else to do; the seed will not bring them ba
 
 - **Event specials**: `event.monthly` and `event.heart_3` only. The generator `ensureEvents` links the published event offers to each generated event. Changing a role's price is refused while a live event links its offer (see the runbook).
 - **The monthly drop** (`horo-be/src/lib/monthly-drop.ts`, flag `monthly_drop`) is cut: the flag stays off, there is no code change, and its two roles are archived. If it is ever turned on again its roles need offers and prices first.
+- **Late-month bonus** (`horo-be/src/lib/monthly-late-bonus.ts`, flag `monthly_late_bonus`, default off): the end-of-month price drop is cut, so the late gap is filled by value, not a second price. From Bangkok day 22, opening the current month with a paid everyday ticket also gives one free ticket for next month, same door and price. It is never a second price: no offer, no catalog row.
 - A reader who already holds a usable promo ตั๋วดวงเดือน for the current month cannot buy a second promo for it. Promo tickets expire at 00:00 Bangkok on the 1st of the next month and stay in the ticket history as derived `expired` rows (`horo-be/docs/shop.md`).
 - Events, dates and the modal: `horo-be/docs/shop.md` (sale events) and `horo-fe/DESIGN.md` ("Signature: โปรวันคู่").
 
