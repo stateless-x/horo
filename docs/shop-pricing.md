@@ -1,8 +1,8 @@
 ---
 type: SPEC
-status: active; the 2026-12-12 price book (roles, honest strikes, the 9-offer catalog, the new pack ladder) is built in horo-be, horo-fe and horo-admin on branch `price-roles` and ships as WP1 to WP3 together; the live prices are set by the owner in horo-admin after that deploy
+status: active; the 2026-12-12 price book is deployed in horo-be, horo-fe and horo-admin, and the owner-approved live prices were set in horo-admin on 2026-12-12 (everyday) and 2026-12-14 (the two event specials)
 scope: how Shop prices, struck prices, offers, event specials and the top-up packs are made, shown and changed (roles, the reprice action, the pack ladder, the runbook)
-last_reviewed: 2026-12-12
+last_reviewed: 2026-12-14
 owner: product
 ---
 
@@ -43,7 +43,7 @@ Chips are no longer held to a band: the old 40 to 45% band and the "a single is 
 
 ## The catalog: 9 offers
 
-Owner decision 2026-12-12 (addendum 2): 17 offers cut to 9. The prices below are the targets the owner sets in horo-admin; the live price of a role is always what `GET /internal/price-book` says (horo-admin's pricing panel).
+Owner decision 2026-12-12 (addendum 2): 17 offers cut to 9. The prices below were set in horo-admin (checked on its catalog page on 2026-12-14); the live price of a role is always what `GET /internal/price-book` says (horo-admin's pricing panel).
 
 | Role | Offer | Price (มู) | Strike for 30 days | Where it is sold |
 | --- | --- | --- | --- | --- |
@@ -115,3 +115,7 @@ Cut (archived in horo-admin, nothing else to do; the seed will not bring them ba
 A price change is made in horo-admin alone, shows the same on every surface, a struck price on screen is one someone was charged in the last 30 days (or the contents' everyday price), and this page names the rule that was used.
 
 FRESH before → after (2026-12-12, re-scored after review): F 3→3 (index line in docs/README.md reworded to the new content and its plan entry now says built, held to ship) · R 2→2 (the stale 10-25 table, `OFFER_ANCHOR` and id-encoded prices are gone and claims were checked against `pricing.ts`, `strike.ts`, `offer-display.ts` and the tests, but the 9-offer prices are targets not live data, and the reprice-chain and pack ladder are not deployed, so it does not reach 3) · E 2→3 (the 17-row id table and id history were removed; three small tables and short rules) · S 3→3 (one spec; shop.md and wallet.md keep the mechanics) · H 3→3 (each rule names its file or role; the runbook is stepwise). Total 13/15 (A band) → 14/15 (A).
+
+FRESH before → after (2026-12-14): F 3→3 · R 2→2 (the status line no longer says the work sits on a branch, and the live
+offer prices were checked on the admin catalog page; strikes, packs and the WP4 note were not re-checked, so not 3) · E 3→3 ·
+S 3→3 · H 3→3. Total 14/15 (A) → 14/15 (A).

@@ -48,6 +48,8 @@ Products left with no live offer (the bundles) disappear from the reader Shop by
 | exam.1 | 69 | 49 | ~~69~~ 49, ลด 28% |
 
 ## 4. Reprice the two sale offers (no strike box; the struck price is the everyday price)
+**Done 2026-12-14** (scheduled task): new offers `event.monthly@20261214` and `event.heart_3@20261214`, both 69 มู. The admin is now at https://admin.สายมู.com (the old `admin-horo.up.railway.app` address returns 404).
+
 | Slot | From | To | Readers see during a sale |
 |---|---|---|---|
 | event.monthly | 99 | 69 | ~~99~~ 69, ลด 30% |
